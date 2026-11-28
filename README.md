@@ -6,4 +6,4 @@
 
 Hi, I'm Kiet, or you can call me by my nickname, Owen. I'm currently a Computer Engineering student at Ho Chi Minh City University of Technology (HCMUT), from 2024 to 2028.
 
-<p align="center"><img src="me.gif" alt="Anime GIF" width="400"></p>
+<p align="center"><img src="me.gif" alt="Anime GIF" width="100%"></p>
